@@ -1,0 +1,1 @@
+The following journal entry is organized as follows:
