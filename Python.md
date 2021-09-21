@@ -2,7 +2,6 @@
 
 ***
 The following journal entry is organized as follows:
-> 1. Data types
 > 2. Variables
 > 3. Operators
 > 4. Conditionals 
@@ -21,6 +20,15 @@ The following journal entry is organized as follows:
 > 17. Best Targeted Programmers
 > 18. Helpful Resources
 
-### Data types
+### Variables
+***
+Python includes very standard variable types. It's available types are: 
+
+### Operators
 ***
 
+### Conditionals
+***
+
+### Loops
+***
