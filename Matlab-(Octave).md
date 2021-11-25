@@ -11,31 +11,76 @@ The following journal entry is organized as follows:
 > 4. Conditional Statements
 > 5. Loops
 > 6. Graphing
-> 7. Built-In Functions/Packages
-> 8. Memory Management
-> 9. Personal Take
-> 10. Helpful Learning Resources
-> 11. References
+> 7. Matrices
+> 8. Built-In Functions/Packages
+> 9. Memory Management
+> 10. Personal Take
+> 11. Helpful Learning Resources
+> 12. References
 
 ### Variables
 ***
-https://www.mathworks.com/help/matlab/matlab_env/create-and-edit-variables.html
+To initialize a new variable, enter the variable name in the Command Window, followed by an equal sign (=) and the value you want to assign to the variable. In MATLAB, you don't need to specify the datatype - although MATLAB does support numerical values, characters and strings, tables, structures, arrays, and so on. 
 
-Pass by reference.
+Here is some examples of how you would initialize variables in MATLAB:
+
+
+`x = 47;`
+
+`y = 5.2;`
+
+`A = [1 2 3; 4 5 6; 7 8 9];`
+
+In MATLAB, variables are passed by reference. For example: whenever a method call has arguments, those are pointing to an address. 
 
 ### Arithmetic
 ***
-https://www.mathworks.com/help/matlab/arithmetic.html
+MATLAB has 3 categories for their arithmetic: Basic Operations, Modulo/Division/Rounding, and Custom Binary Functions
+
+For Basic Operations we have the usual:
+* add (+)
+* sum (which sums the elements of an array)
+* subtract (-)
+* multiplication (.*) along with Matrix multiplication (*)
+* division (/)
+* powers (.^)
+
+MATLAB supports modulo by using the term **mod** which gives the remainder after division.
+Finally there is a custom binary function labeled **bsxfun** which you can apply an operation to two arrays with implicit expansion enabled. 
 
 
 ### Syntax
 ***
+First thing to note is that MATLAB runs on its own software. This is a relatively expensive subscription, but the tool has everything you need. You run your program right within MATLAB itself. **(Insert Photos)**
+
+MATLAB environment behaves like a super-complex calculator. You can even enter commands at the >> command prompt. Once you give MATLAB a command, it is executed right away as it is an interpreted environment. **(INSERT IMAGE OF QUICK MATH B) )**
+
 https://www.tutorialspoint.com/matlab/matlab_syntax.htm
 
+The semicolon ( **;** ) is used at the end of each line in MATLAB to indicate the end of a statement. 
+
+Single line comments are used by the percent sign symbol, **%**.
+For longer comments, you can use **%{** to open then **%}** to close.
 
 ### Conditional Statements
 ***
-https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html
+MATLAB supports conditional statements
+
+`if x < 5`
+
+`disp ("x is larger than 5");`
+
+`elseif x == 5`
+
+`disp ("x is 5");`
+
+`else`
+
+`disp ("x is less than 5");`
+
+`end`
+
+In addition to if statements, MATLAB also supports switch statements.
 
 
 ### Loops
@@ -48,6 +93,10 @@ https://www.uwyo.edu/ceas/resources/current-students/classes/esig%20help/Windows
 ***
 https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-functions.html
 
+
+
+### Matrices 
+***
 
 
 ### Built-In Functions/Packages
