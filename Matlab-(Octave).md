@@ -52,7 +52,15 @@ https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-f
 
 ### Built-In Functions/Packages
 ***
-https://www.mathworks.com/help/matlab/referencelist.html?type=function&category=index&s_tid=CRUX_lftnav_function_index
+MATLAB does provide some useful built-in functions. To name a few: 
+* length - to give the length of an array 
+* isempty - determines if an array is empty
+* sortrows - sorts rows of a matrix/table
+* join - combines strings
+* convertCharsToStrings - converts character arrays to string arrays
+* contains - determines if a pattern is in a string
+
+You can access the extended list of built-in functions [here](https://www.mathworks.com/help/matlab/referencelist.html?type=function&category=index&s_tid=CRUX_lftnav_function_index).
 
 
 ### Memory Management
@@ -62,10 +70,6 @@ Memory for Arrays: MATLAB allocates a contiguous block of memory and stores the 
 The memory requirements differ for MATLAB data types. [Here](https://www.mathworks.com/help/matlab/matlab_prog/strategies-for-efficient-use-of-memory.html#:~:text=It%20is%20more%20memory%20efficient,requiring%20temporary%20storage%20in%20memory.) is a list of ways you can be more memory efficient when coding in MATLAB.
 
 Working with larger data sets in MATLAB can be dangerous as you may run out of memory. One practice to do to help minimize this risk is to look into [preallocation](https://www.mathworks.com/help/matlab/matlab_prog/preallocating-arrays.html) when it comes to your arrays  .
-
-
-https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html
-https://www.mathworks.com/help/matlab/matlab_prog/strategies-for-efficient-use-of-memory.html
 
 
 ### Personal Take
