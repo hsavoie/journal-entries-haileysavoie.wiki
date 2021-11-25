@@ -21,6 +21,7 @@ The following journal entry is organized as follows:
 ***
 https://www.mathworks.com/help/matlab/matlab_env/create-and-edit-variables.html
 
+Pass by reference.
 
 ### Arithmetic
 ***
@@ -56,6 +57,13 @@ https://www.mathworks.com/help/matlab/referencelist.html?type=function&category=
 
 ### Memory Management
 ***
+Memory for Arrays: MATLAB allocates a contiguous block of memory and stores the array within that block. MATLAB expends the array according to the alterations made as the program goes on. When copying an array to make a duplicate, MATLAB copies the reference to the original array as oppose to creating a whole new one.
+
+The memory requirements differ for MATLAB data types. [Here](https://www.mathworks.com/help/matlab/matlab_prog/strategies-for-efficient-use-of-memory.html#:~:text=It%20is%20more%20memory%20efficient,requiring%20temporary%20storage%20in%20memory.) is a list of ways you can be more memory efficient when coding in MATLAB.
+
+Working with larger data sets in MATLAB can be dangerous as you may run out of memory. One practice to do to help minimize this risk is to look into [preallocation](https://www.mathworks.com/help/matlab/matlab_prog/preallocating-arrays.html) when it comes to your arrays  .
+
+
 https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html
 https://www.mathworks.com/help/matlab/matlab_prog/strategies-for-efficient-use-of-memory.html
 
@@ -88,4 +96,6 @@ https://www.mathworks.com/videos/using-basic-plotting-functions-69018.html
 
 [Memory Allocation](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html)
 
-[Efficient Use of Memory](https://www.mathworks.com/help/matlab/matlab_prog/strategies-for-efficient-use-of-memory.html)
+[Preallocation](https://www.mathworks.com/help/matlab/matlab_prog/preallocating-arrays.html) 
+
+[Efficient Use of Memory](https://www.mathworks.com/help/matlab/matlab_prog/strategies-for-efficient-use-of-memory.html#:~:text=It%20is%20more%20memory%20efficient,requiring%20temporary%20storage%20in%20memory.)
