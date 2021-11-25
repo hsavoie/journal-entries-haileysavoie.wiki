@@ -1,6 +1,6 @@
 ### **Introduction**
 
-![640px-Racket-logo svg](https://user-images.githubusercontent.com/43451030/142746071-8ccdced0-07a7-44df-89e2-347100b54cfd.png)
+![MATLAB-Symbol](https://user-images.githubusercontent.com/43451030/143500018-647ce644-ffb9-4af3-947f-d14d50010345.jpg)
 
 
 ***
