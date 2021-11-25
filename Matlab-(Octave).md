@@ -72,3 +72,20 @@ https://www.mathworks.com/videos/using-basic-plotting-functions-69018.html
 
 ### References
 ***
+[Variables](https://www.mathworks.com/help/matlab/matlab_env/create-and-edit-variables.html)
+
+[Arithmetic](https://www.mathworks.com/help/matlab/arithmetic.html)
+
+[Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
+
+[Conditional Statements](https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html)
+
+[Loops](https://www.uwyo.edu/ceas/resources/current-students/classes/esig%20help/Windows%20Help%20Files/MatLab/Loop%20Types.pdf)
+
+[Plotting Graphs](https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-functions.html)
+
+[Built-in Functions](https://www.mathworks.com/help/matlab/referencelist.html?type=function&category=index&s_tid=CRUX_lftnav_function_index)
+
+[Memory Allocation](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html)
+
+[Efficient Use of Memory](https://www.mathworks.com/help/matlab/matlab_prog/strategies-for-efficient-use-of-memory.html)
